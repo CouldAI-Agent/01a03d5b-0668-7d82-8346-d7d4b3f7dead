@@ -1,2 +1,3 @@
-# 01a03d5b-0668-7d82-8346-d7d4b3f7dead
-so mala as promt pahije ki tya madhe mi traffic police ha traffice detect karnar and te ealy baghu shakanar ki kon rule brak kart ahe base on that mala ass pront de ki te ya problem statement varti...
+# flutter_template
+
+A new Flutter project.
