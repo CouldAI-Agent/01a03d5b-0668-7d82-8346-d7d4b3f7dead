@@ -12,7 +12,7 @@ class DashboardScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('Today\\'s Overview', style: Theme.of(context).textTheme.headlineSmall),
+            Text('Today\'s Overview', style: Theme.of(context).textTheme.headlineSmall),
             const SizedBox(height: 16),
             LayoutBuilder(
               builder: (context, constraints) {
